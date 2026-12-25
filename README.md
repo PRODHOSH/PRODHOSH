@@ -72,7 +72,7 @@ A faster alternative to the official GSSoC 2026 leaderboard, with PR scoring, ra
 
 ### EcoLens
 
-**Winner of the Cloudinary May Mini Hack 2026.** Scans a website or repo for heavy images and video, then uses Cloudinary to make them lighter without changing how they look. Every scan reports the bandwidth and CO2 you saved.
+**Winner of the Cloudinary April–May Mini-Hack 2026.** Scans a website or repo for heavy images and video, then uses Cloudinary to make them lighter without changing how they look. Every scan reports the bandwidth and CO2 you saved.
 
 `Next.js` `TypeScript` `Cloudinary`
 
@@ -113,9 +113,9 @@ Open-source library of 86 animated React components, 4 app templates, 13 live ba
 
 | Award | Where |
 | --- | --- |
-| Winner | Cloudinary May Mini Hack 2026, with EcoLens |
+| Winner | Cloudinary April–May Mini-Hack 2026, with EcoLens |
 | 2nd place | ELUSOC 2026, among 13,000+ contributors, as Project Admin of OSSfolio |
-| Rank 932 of 56,000 | GSSoC 2026 as Campus Ambassador, 97 merged PRs across 20 repos |
+| Rank 15 of 55,000+ | GSSoC 2026 as Campus Ambassador, 97 merged PRs across 20 repos |
 | 3rd prize | GadgetXpo Paradox '26, IIT Madras, for a BB84 quantum key distribution simulation |
 
 **Certifications:** AWS Certified Cloud Practitioner, Cloudinary Media Developer Master, Claude Code 101 (Anthropic), Supervised Machine Learning (DeepLearning.AI).
