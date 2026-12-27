@@ -1,174 +1,113 @@
-<div align="center">
-
-<img src="./assets/name-heatmap.svg" alt="PRODHOSH spelled out in a contribution heatmap grid" width="100%">
-
-<h3>CTO at Annexra. I build products that people use every day.</h3>
-
+<p align="center">
 <a href="https://prodhosh.me">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=7F00FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Agentic+AI+%26+Fintech;Open+to+Freelance+and+SDE+Roles;Trust+The+Process" alt="Full-Stack Developer. Agentic AI and Fintech. Open to Freelance and SDE Roles." />
+<picture>
+<source media="(max-width: 640px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/hero/phone-dark-still.svg">
+<source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/hero/phone-light-still.svg">
+<source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/hero/phone-dark.svg">
+<source media="(max-width: 640px)" srcset="./assets/hero/phone-light.svg">
+<source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/hero/wide-dark-still.svg">
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero/wide-light-still.svg">
+<source media="(prefers-color-scheme: dark)" srcset="./assets/hero/wide-dark.svg">
+<img src="./assets/hero/wide-light.svg" width="100%" alt="Prodhosh V S, drawn from behind in text characters, wearing a hoodie and headphones. CTO at Annexra, building Quarry UI. Studies CS at VIT Chennai and Data Science at IIT Madras. Into agentic AI and fintech. Open to SDE roles and freelance work.">
+</picture>
 </a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-prodhosh.me-7F00FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://prodhosh.me)
-[![Blog](https://img.shields.io/badge/Blog-blog.prodhosh.me-7F00FF?style=for-the-badge&logo=rss&logoColor=white)](https://blog.prodhosh.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-prodhoshvs-7F00FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prodhoshvs)
-[![Email](https://img.shields.io/badge/Email-hello%40prodhosh.me-7F00FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@prodhosh.me)
+<p align="center">
+<b><a href="https://prodhosh.me">Portfolio</a></b> ·
+<b><a href="https://prodhosh.me/prodhosh-resume.pdf">Resume</a></b> ·
+<a href="https://linkedin.com/in/prodhoshvs">LinkedIn</a> ·
+<a href="https://x.com/prodhosh3">X</a> ·
+<a href="https://instagram.com/itzprodhosh">Instagram</a> ·
+<a href="https://blog.prodhosh.me">Blog</a> ·
+<a href="mailto:hello@prodhosh.me">Email</a> ·
+<a href="https://links.prodhosh.me">All links</a>
+</p>
 
-</div>
+<br>
 
----
+<img align="right" width="430" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Pixel art of a developer coding at a desk in a cozy game room at night">
 
-## About
+### Hey, I'm Prodhosh :)
 
-### The Blueprint.
+CS student at VIT Chennai, also doing a BS in Data Science at IIT Madras. Right now I'm building things at Annexra as CTO.
 
-I'm Prodhosh. I learn something new every single day, and I genuinely enjoy it. I like working with people, figuring things out together and shipping work I'm proud of.
+I love building things people actually use: good design, useful ideas, products that just make sense.
 
-I've freelanced with a bunch of companies and startups, building software solutions, automations, full software systems and websites. Today I'm the CTO at [Annexra](https://annexra.in), where I own the architecture, delivery and engineering quality for everything we build.
+These days I'm into agentic AI, fintech, system design and the business side of tech. I'm always curious and always building, with a lot still to figure out.
 
-I'm a CS sophomore at VIT Chennai, doing a BS in Data Science at IIT Madras alongside it.
+<br clear="both">
 
-- **Right now:** CTO at Annexra, full-stack intern at Midgreen
-- **Learning:** agentic AI, fintech, system design and how software behaves when real people and real money depend on it
-- **Leveling up in cloud:** AWS, every day
-- **Open to:** freelance projects and SDE roles
+**Need something built?** I freelance too: websites, ERPs, billing systems, internal workspaces, workflow automation, data analytics and AI tools. [hello@prodhosh.me](mailto:hello@prodhosh.me)
 
----
+## Quarry UI
 
-## Featured projects
+<a href="https://quarryui.tech"><img src="https://raw.githubusercontent.com/PRODHOSH/quarry-ui/main/.github/assets/reel.webp" alt="Quarry UI components in motion: coffee being poured, photos drying on a line, a map unfolding and a lighthouse turning" width="100%"></a>
+
+**Websites you can touch.** I design React components when I'm bored, and it grew into my main project. They're free, and they act like real things: you pull them, peel them, unzip them and shred them. One command and the code is yours.
+
+**[See them all](https://quarryui.tech)** · [Components](https://quarryui.tech/components) · [Docs](https://quarryui.tech/docs/installation) · [Code](https://github.com/PRODHOSH/quarry-ui)
+
+## More things I've built
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://bsprep.in"><img src="./assets/bsprep.jpg" alt="BS Prep" width="100%"></a>
-
-### BS Prep
-
-Exam prep platform for IIT Madras BS students. Tamil video courses, live classes, quizzes, GPA tools, an in-browser compiler and an AI doubt assistant. I lead engineering and shipped 4 products on one stack. **500+ daily active users.**
-
-`Next.js` `TypeScript` `Supabase` `Razorpay`
-
-[Website](https://bsprep.in) | [GitHub](https://github.com/PRODHOSH/bs-prep)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://gssoc-tracker.vercel.app"><img src="./assets/gssoc.jpg" alt="GSSoC Tracker" width="100%"></a>
-
-### GSSoC Tracker
-
-A faster alternative to the official GSSoC 2026 leaderboard, with PR scoring, rankings, analytics and email alerts. **3,000+ users, 150,000+ contribution events and 100+ stars.**
-
-`Next.js` `TypeScript` `GitHub API` `PostgreSQL`
-
-[Website](https://gssoc-tracker.vercel.app) | [GitHub](https://github.com/PRODHOSH/gssoc-tracker)
-
-</td>
+<td width="33%" align="center" valign="top"><img src="./assets/icons/space.svg" alt="" align="left" width="200" height="1"><a href="https://wanderlot.prodhosh3.workers.dev/"><img src="./assets/icons/wanderlot.png" alt="Wanderlot" width="60"></a><br><sub><b><a href="https://wanderlot.prodhosh3.workers.dev/">Wanderlot</a></b></sub><br><sub>A 3D board game to play with friends</sub></td>
+<td width="33%" align="center" valign="top"><img src="./assets/icons/space.svg" alt="" align="left" width="200" height="1"><a href="https://github.com/PRODHOSH/relay"><img src="./assets/icons/relay.png" alt="Relay" width="60"></a><br><sub><b><a href="https://github.com/PRODHOSH/relay">Relay</a></b></sub><br><sub>LaTeX PDFs and bulk email, locally</sub></td>
+<td width="33%" align="center" valign="top"><img src="./assets/icons/space.svg" alt="" align="left" width="200" height="1"><a href="https://rage-click.pages.dev"><img src="./assets/icons/rage-click.png" alt="Rage Click" width="60"></a><br><sub><b><a href="https://rage-click.pages.dev">Rage Click</a></b></sub><br><sub>A Christmas card that fights back</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://ecolens-cloudinary.vercel.app"><img src="./assets/ecolens.png" alt="EcoLens" width="100%"></a>
-
-### EcoLens
-
-**Winner of the Cloudinary April–May Mini-Hack 2026.** Scans a website or repo for heavy images and video, then uses Cloudinary to make them lighter without changing how they look. Every scan reports the bandwidth and CO2 you saved.
-
-`Next.js` `TypeScript` `Cloudinary`
-
-[Website](https://ecolens-cloudinary.vercel.app) | [GitHub](https://github.com/PRODHOSH/ecolens-cloudinary)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://quarry-ui.vercel.app"><img src="./assets/quarry.jpg" alt="Quarry UI" width="100%"></a>
-
-### Quarry UI
-
-Open-source library of 86 animated React components, 4 app templates, 13 live backgrounds, 18 loaders and 78 design-system briefs. Install anything with one shadcn CLI command.
-
-`React` `TypeScript` `Tailwind CSS` `Framer Motion`
-
-[Website](https://quarry-ui.vercel.app) | [GitHub](https://github.com/PRODHOSH/quarry-ui)
-
-</td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/PRODHOSH/forkguard"><img src="./assets/icons/forkguard.png" alt="ForkGuard" width="60"></a><br><sub><b><a href="https://github.com/PRODHOSH/forkguard">ForkGuard</a></b></sub><br><sub>Finds malware hidden in a repo</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://everyscreen.pages.dev"><img src="./assets/icons/everyscreen.png" alt="EveryScreen" width="60"></a><br><sub><b><a href="https://everyscreen.pages.dev">EveryScreen</a></b></sub><br><sub>Any page on real-size devices</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://gssoc-tracker.vercel.app"><img src="./assets/icons/gssoc-tracker.png" alt="GSSoC Tracker" width="60"></a><br><sub><b><a href="https://gssoc-tracker.vercel.app">GSSoC Tracker</a></b></sub><br><sub>PR scores, ranks and alerts</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/PRODHOSH/hatch"><img src="./assets/icons/hatch.png" alt="Hatch" width="60"></a><br><sub><b><a href="https://github.com/PRODHOSH/hatch">Hatch</a></b></sub><br><sub>A Dynamic Island for the MacBook notch</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://bsprep.in"><img src="./assets/icons/bs-prep.png" alt="BS Prep" width="60"></a><br><sub><b><a href="https://bsprep.in">BS Prep</a></b></sub><br><sub>Exam prep with 500+ daily users</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://fall-line-83w.pages.dev"><img src="./assets/icons/fall-line.png" alt="Fall Line" width="60"></a><br><sub><b><a href="https://fall-line-83w.pages.dev">Fall Line</a></b></sub><br><sub>Snowboard down your GitHub year</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://prodhosh.github.io/fuji-home/compare.html"><img src="./assets/icons/fuji-home.png" alt="Fuji Home" width="60"></a><br><sub><b><a href="https://prodhosh.github.io/fuji-home/compare.html">Fuji Home</a></b></sub><br><sub>A calm home screen for Android TV</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://prodhosh.me"><img src="./assets/icons/prodhosh-me.png" alt="My portfolio" width="60"></a><br><sub><b><a href="https://prodhosh.me">My portfolio</a></b></sub><br><sub>Fly a small plane over my work</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://chennai-diorama.pages.dev"><img src="./assets/icons/namma-chennai.png" alt="Namma Chennai" width="60"></a><br><sub><b><a href="https://chennai-diorama.pages.dev">Namma Chennai</a></b></sub><br><sub>A tiny Chennai you can walk around</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://ramanujan-notebook.pages.dev"><img src="./assets/icons/ramanujan.png" alt="Ramanujan's Notebook" width="60"></a><br><sub><b><a href="https://ramanujan-notebook.pages.dev">Ramanujan's Notebook</a></b></sub><br><sub>His story in 3D, told as you scroll</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/PRODHOSH/vector"><img src="./assets/icons/vector.png" alt="Vector" width="60"></a><br><sub><b><a href="https://github.com/PRODHOSH/vector">Vector</a></b></sub><br><sub>A task board made for students</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://flashfetch.vercel.app"><img src="./assets/icons/flashfetch.png" alt="FlashFetch" width="60"></a><br><sub><b><a href="https://flashfetch.vercel.app">FlashFetch</a></b></sub><br><sub>Ask your documents, get cited answers</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://ecolens-cloudinary.vercel.app"><img src="./assets/icons/ecolens.png" alt="EcoLens" width="60"></a><br><sub><b><a href="https://ecolens-cloudinary.vercel.app">EcoLens</a></b></sub><br><sub>Makes heavy websites lighter</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/PRODHOSH/kivo"><img src="./assets/icons/kivo.png" alt="Kivo" width="60"></a><br><sub><b><a href="https://github.com/PRODHOSH/kivo">Kivo</a></b></sub><br><sub>A voice assistant that runs offline</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/PRODHOSH/ossfolio"><img src="./assets/icons/ossfolio.png" alt="OSSfolio" width="60"></a><br><sub><b><a href="https://github.com/PRODHOSH/ossfolio">OSSfolio</a></b></sub><br><sub>Your open source work on one page</sub></td>
 </tr>
 </table>
 
-**Also built:** [Kivo](https://kivo.prodhosh.me), a voice assistant that runs your desktop on local AI. [Relay](https://relay.prodhosh.me), which makes LaTeX PDFs and sends bulk email from your own machine. [FlashFetch](https://flashfetch.vercel.app), document Q&A that cites its sources. [See all 17 projects on prodhosh.me](https://prodhosh.me).
-
----
-
-## Experience
-
-| Role | Company | When | What I did |
-| --- | --- | --- | --- |
-| Chief Technology Officer | [Annexra](https://annexra.in) | Aug 2026 to now | Promoted to CTO within 2 months. Built a D2C e-commerce platform (OTP login, Razorpay checkout, GST-aware pricing, server-side price checks) and an internal ERP with custom roles and PostgreSQL Row Level Security. |
-| Full-Stack Developer Intern | [Midgreen](https://midgreen.in) | Sep 2026 to now | Wrote a deterministic search and matching engine for sustainable packaging that ranks 25 materials on 7 weighted factors. Built the public site and admin panel with 83 automated tests. |
-| Next.js Developer Intern | [Sindra](https://sindra.tech) | Jul to Sep 2026 | Built Sindra Internal OS, one workspace for tasks, CRM, chat, calendar and documents, with role-based access and a custom email system. |
-
----
-
-## Achievements
-
-| Award | Where |
-| --- | --- |
-| Winner | Cloudinary April–May Mini-Hack 2026, with EcoLens |
-| 2nd place | ELUSOC 2026, among 13,000+ contributors, as Project Admin of OSSfolio |
-| Rank 15 of 55,000+ | GSSoC 2026 as Campus Ambassador, 97 merged PRs across 20 repos |
-| 3rd prize | GadgetXpo Paradox '26, IIT Madras, for a BB84 quantum key distribution simulation |
-
-**Certifications:** AWS Certified Cloud Practitioner, Cloudinary Media Developer Master, Claude Code 101 (Anthropic), Supervised Machine Learning (DeepLearning.AI).
-
----
+[See all my repos](https://github.com/PRODHOSH?tab=repositories)
 
 ## Tech I work with
 
-<div align="center">
-
 <table>
-<tr><td><b>Languages</b></td><td><img src="https://cdn.simpleicons.org/python" title="Python" alt="Python" width="40" height="40"/> <img src="https://cdn.simpleicons.org/typescript" title="TypeScript" alt="TypeScript" width="40" height="40"/> <img src="https://cdn.simpleicons.org/javascript" title="JavaScript" alt="JavaScript" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"/> <img src="https://cdn.simpleicons.org/c" title="C" alt="C" width="40" height="40"/> <img src="https://cdn.simpleicons.org/cplusplus" title="C++" alt="C++" width="40" height="40"/> <img src="https://cdn.simpleicons.org/html5" title="HTML" alt="HTML" width="40" height="40"/> <img src="https://cdn.simpleicons.org/css" title="CSS" alt="CSS" width="40" height="40"/></td></tr>
-<tr><td><b>Frontend</b></td><td><img src="https://cdn.simpleicons.org/react" title="React" alt="React" width="40" height="40"/> <img src="https://cdn.simpleicons.org/nextdotjs" title="Next.js" alt="Next.js" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React Native" alt="React Native" width="40" height="40"/> <img src="https://cdn.simpleicons.org/tailwindcss" title="Tailwind CSS" alt="Tailwind CSS" width="40" height="40"/> <img src="https://cdn.simpleicons.org/shadcnui/white" title="shadcn/ui" alt="shadcn/ui" width="40" height="40"/> <img src="https://cdn.simpleicons.org/framer/white" title="Framer Motion" alt="Framer Motion" width="40" height="40"/></td></tr>
-<tr><td><b>Backend</b></td><td><img src="https://cdn.simpleicons.org/nodedotjs" title="Node.js" alt="Node.js" width="40" height="40"/> <img src="https://cdn.simpleicons.org/fastapi" title="FastAPI" alt="FastAPI" width="40" height="40"/> <img src="https://cdn.simpleicons.org/hono" title="Hono" alt="Hono" width="40" height="40"/></td></tr>
-<tr><td><b>AI and automation</b></td><td><img src="https://cdn.simpleicons.org/claude" title="Claude" alt="Claude" width="40" height="40"/> <img src="https://cdn.simpleicons.org/anthropic/white" title="Anthropic" alt="Anthropic" width="40" height="40"/> <img src="https://cdn.simpleicons.org/n8n" title="n8n" alt="n8n" width="40" height="40"/></td></tr>
-<tr><td><b>Data and ML</b></td><td><img src="https://cdn.simpleicons.org/numpy" title="NumPy" alt="NumPy" width="40" height="40"/> <img src="https://cdn.simpleicons.org/pandas" title="Pandas" alt="Pandas" width="40" height="40"/> <img src="https://cdn.simpleicons.org/scikitlearn" title="Scikit-learn" alt="Scikit-learn" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" title="Matplotlib" alt="Matplotlib" width="40" height="40"/> <img src="https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-darkbg.svg" title="Seaborn" alt="Seaborn" width="40" height="40"/></td></tr>
-<tr><td><b>Databases</b></td><td><img src="https://cdn.simpleicons.org/mysql" title="MySQL" alt="MySQL" width="40" height="40"/> <img src="https://cdn.simpleicons.org/postgresql" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/> <img src="https://cdn.simpleicons.org/supabase" title="Supabase" alt="Supabase" width="40" height="40"/> <img src="https://cdn.simpleicons.org/neon" title="Neon" alt="Neon" width="40" height="40"/></td></tr>
-<tr><td><b>Payments and email</b></td><td><img src="https://cdn.simpleicons.org/razorpay" title="Razorpay" alt="Razorpay" width="40" height="40"/> <img src="https://cdn.simpleicons.org/resend/white" title="Resend" alt="Resend" width="40" height="40"/></td></tr>
-<tr><td><b>Cloud and hosting</b></td><td><img src="https://skillicons.dev/icons?i=aws" title="AWS" alt="AWS" width="40" height="40"/> <img src="https://cdn.simpleicons.org/googlecloud" title="Google Cloud" alt="Google Cloud" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=cloudflare" title="Cloudflare" alt="Cloudflare" width="40" height="40"/> <img src="https://cdn.simpleicons.org/cloudflareworkers" title="Cloudflare Workers" alt="Cloudflare Workers" width="40" height="40"/> <img src="https://cdn.simpleicons.org/cloudinary" title="Cloudinary" alt="Cloudinary" width="40" height="40"/> <img src="https://cdn.simpleicons.org/vercel/white" title="Vercel" alt="Vercel" width="40" height="40"/> <img src="https://cdn.simpleicons.org/netlify" title="Netlify" alt="Netlify" width="40" height="40"/> <img src="https://cdn.simpleicons.org/render" title="Render" alt="Render" width="40" height="40"/> <img src="https://cdn.simpleicons.org/railway/white" title="Railway" alt="Railway" width="40" height="40"/> <img src="https://cdn.simpleicons.org/digitalocean" title="DigitalOcean" alt="DigitalOcean" width="40" height="40"/> <img src="https://cdn.simpleicons.org/hetzner" title="Hetzner" alt="Hetzner" width="40" height="40"/></td></tr>
-<tr><td><b>DevOps and tools</b></td><td><img src="https://cdn.simpleicons.org/docker" title="Docker" alt="Docker" width="40" height="40"/> <img src="https://cdn.simpleicons.org/git" title="Git" alt="Git" width="40" height="40"/> <img src="https://cdn.simpleicons.org/githubactions" title="GitHub Actions" alt="GitHub Actions" width="40" height="40"/></td></tr>
+<tr><td><b>Languages</b></td><td><kbd><img src="https://cdn.simpleicons.org/typescript" alt="" width="18" height="18"> TypeScript</kbd> <kbd><img src="https://cdn.simpleicons.org/javascript" alt="" width="18" height="18"> JavaScript</kbd> <kbd><img src="https://cdn.simpleicons.org/python" alt="" width="18" height="18"> Python</kbd> <kbd><img src="https://cdn.simpleicons.org/swift" alt="" width="18" height="18"> Swift</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" width="18" height="18"> Java</kbd> <kbd><img src="https://cdn.simpleicons.org/dotnet" alt="" width="18" height="18"> C#</kbd> <kbd><img src="https://cdn.simpleicons.org/c" alt="" width="18" height="18"> C</kbd> <kbd><img src="https://cdn.simpleicons.org/cplusplus" alt="" width="18" height="18"> C++</kbd> <kbd><img src="https://cdn.simpleicons.org/html5" alt="" width="18" height="18"> HTML</kbd> <kbd><img src="https://cdn.simpleicons.org/css" alt="" width="18" height="18"> CSS</kbd></td></tr>
+<tr><td><b>Frontend</b></td><td><kbd><img src="https://cdn.simpleicons.org/react" alt="" width="18" height="18"> React</kbd> <kbd><img src="https://cdn.simpleicons.org/nextdotjs/black/white" alt="" width="18" height="18"> Next.js</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="" width="18" height="18"> React&nbsp;Native</kbd> <kbd><img src="https://cdn.simpleicons.org/tailwindcss" alt="" width="18" height="18"> Tailwind&nbsp;CSS</kbd> <kbd><img src="https://cdn.simpleicons.org/shadcnui/black/white" alt="" width="18" height="18"> shadcn/ui</kbd> <kbd><img src="https://cdn.simpleicons.org/vite" alt="" width="18" height="18"> Vite</kbd></td></tr>
+<tr><td><b>3D and motion</b></td><td><kbd><img src="https://cdn.simpleicons.org/threedotjs/black/white" alt="" width="18" height="18"> Three.js</kbd> <kbd><img src="https://cdn.simpleicons.org/webgl" alt="" width="18" height="18"> WebGL</kbd> <kbd><img src="https://cdn.simpleicons.org/greensock/4f7a00/88CE02" alt="" width="18" height="18"> GSAP</kbd> <kbd><img src="https://cdn.simpleicons.org/framer/black/white" alt="" width="18" height="18"> Framer&nbsp;Motion</kbd></td></tr>
+<tr><td><b>Backend</b></td><td><kbd><img src="https://cdn.simpleicons.org/nodedotjs" alt="" width="18" height="18"> Node.js</kbd> <kbd><img src="https://cdn.simpleicons.org/express/black/white" alt="" width="18" height="18"> Express</kbd> <kbd><img src="https://cdn.simpleicons.org/hono" alt="" width="18" height="18"> Hono</kbd> <kbd><img src="https://cdn.simpleicons.org/fastapi" alt="" width="18" height="18"> FastAPI</kbd></td></tr>
+<tr><td><b>Databases and caching</b></td><td><kbd><img src="https://cdn.simpleicons.org/postgresql" alt="" width="18" height="18"> PostgreSQL</kbd> <kbd><img src="https://cdn.simpleicons.org/supabase" alt="" width="18" height="18"> Supabase</kbd> <kbd><img src="https://cdn.simpleicons.org/neon" alt="" width="18" height="18"> Neon</kbd> <kbd><img src="https://cdn.simpleicons.org/mysql" alt="" width="18" height="18"> MySQL</kbd> <kbd><img src="https://cdn.simpleicons.org/mongodb" alt="" width="18" height="18"> MongoDB</kbd> <kbd><img src="https://cdn.simpleicons.org/redis" alt="" width="18" height="18"> Redis</kbd> <kbd><img src="https://cdn.simpleicons.org/drizzle/5a7d00/C5F74F" alt="" width="18" height="18"> Drizzle</kbd> <kbd><img src="https://cdn.simpleicons.org/prisma/_/white" alt="" width="18" height="18"> Prisma</kbd></td></tr>
+<tr><td><b>AI and automation</b></td><td><kbd><img src="https://cdn.simpleicons.org/claude" alt="" width="18" height="18"> Claude</kbd> <kbd><img src="https://cdn.simpleicons.org/anthropic/black/white" alt="" width="18" height="18"> Anthropic&nbsp;API</kbd> <kbd><img src="https://cdn.simpleicons.org/n8n" alt="" width="18" height="18"> n8n</kbd></td></tr>
+<tr><td><b>Data and ML</b></td><td><kbd><img src="https://cdn.simpleicons.org/numpy/_/4DABCF" alt="" width="18" height="18"> NumPy</kbd> <kbd><img src="https://cdn.simpleicons.org/pandas/_/white" alt="" width="18" height="18"> Pandas</kbd> <kbd><img src="https://cdn.simpleicons.org/scikitlearn" alt="" width="18" height="18"> Scikit-learn</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="" width="18" height="18"> Matplotlib</kbd> <kbd><img src="https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-darkbg.svg" alt="" width="18" height="18"> Seaborn</kbd></td></tr>
+<tr><td><b>Apps and tools</b></td><td><kbd><img src="https://cdn.simpleicons.org/apple/black/white" alt="" width="18" height="18"> macOS</kbd> <kbd><img src="https://cdn.simpleicons.org/android" alt="" width="18" height="18"> Android&nbsp;TV</kbd> <kbd><img src="https://cdn.simpleicons.org/googlechrome" alt="" width="18" height="18"> Chrome&nbsp;extensions</kbd> <kbd><img src="https://cdn.simpleicons.org/npm" alt="" width="18" height="18"> npm&nbsp;packages</kbd></td></tr>
+<tr><td><b>Cloud and hosting</b></td><td><kbd><img src="https://skillicons.dev/icons?i=aws" alt="" width="18" height="18"> AWS</kbd> <kbd><img src="https://cdn.simpleicons.org/googlecloud" alt="" width="18" height="18"> Google&nbsp;Cloud</kbd> <kbd><img src="https://skillicons.dev/icons?i=cloudflare" alt="" width="18" height="18"> Cloudflare</kbd> <kbd><img src="https://cdn.simpleicons.org/cloudflareworkers" alt="" width="18" height="18"> Workers</kbd> <kbd><img src="https://cdn.simpleicons.org/vercel/black/white" alt="" width="18" height="18"> Vercel</kbd> <kbd><img src="https://cdn.simpleicons.org/netlify" alt="" width="18" height="18"> Netlify</kbd> <kbd><img src="https://cdn.simpleicons.org/render/black/white" alt="" width="18" height="18"> Render</kbd> <kbd><img src="https://cdn.simpleicons.org/railway/black/white" alt="" width="18" height="18"> Railway</kbd> <kbd><img src="https://cdn.simpleicons.org/digitalocean" alt="" width="18" height="18"> DigitalOcean</kbd> <kbd><img src="https://cdn.simpleicons.org/hetzner" alt="" width="18" height="18"> Hetzner</kbd> <kbd><img src="https://cdn.simpleicons.org/cloudinary" alt="" width="18" height="18"> Cloudinary</kbd></td></tr>
+<tr><td><b>Payments and email</b></td><td><kbd><img src="https://cdn.simpleicons.org/razorpay/_/3395FF" alt="" width="18" height="18"> Razorpay</kbd> <kbd><img src="https://cdn.simpleicons.org/resend/black/white" alt="" width="18" height="18"> Resend</kbd></td></tr>
+<tr><td><b>DevOps</b></td><td><kbd><img src="https://cdn.simpleicons.org/docker" alt="" width="18" height="18"> Docker</kbd> <kbd><img src="https://cdn.simpleicons.org/git" alt="" width="18" height="18"> Git</kbd> <kbd><img src="https://cdn.simpleicons.org/githubactions" alt="" width="18" height="18"> GitHub&nbsp;Actions</kbd></td></tr>
 </table>
-
-</div>
-
----
 
 ## Life on GitHub
 
-Everything here updates on its own. The graph shows a year of contributions, and the koi is redrawn every night from what I shipped that day.
+<img src="./profile-3d-contrib/profile-gitblock.svg" alt="A year of my contributions as 3D blocks" width="100%">
 
-<div align="center">
+## From my blog
 
-<img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D contribution calendar" width="100%">
-
-<img src="koi/koi.gif" width="256" alt="A pixel koi drawn from my GitHub activity, made with git-koi">
-
-<sub>The koi is drawn by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a></sub>
-
-<br><br>
-
-[![Followers](https://img.shields.io/github/followers/PRODHOSH?style=for-the-badge&logo=github&label=Followers&color=7F00FF)](https://github.com/PRODHOSH?tab=followers)
-[![Public repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&label=Public%20repos&color=7F00FF&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FPRODHOSH)](https://github.com/PRODHOSH?tab=repositories)
-[![On GitHub since](https://img.shields.io/badge/On_GitHub_since-May_2025-7F00FF?style=for-the-badge&logo=github)](https://github.com/PRODHOSH)
-
-<a href="https://holopin.io/@prodhosh"><img src="https://holopin.me/prodhosh" alt="Prodhosh's Holopin badges, links to the full Holopin profile" width="100%"></a>
-
-</div>
-
----
-
-## Latest from my blog
-
-I write about building real products, open source and what I learn along the way.
+<img align="right" src="koi/koi.gif" width="22%" alt="A pixel koi drawn from my GitHub activity">
 
 <!-- BLOG-POST-LIST:START -->
 - [Free tools for student developers in 2026](https://blog.prodhosh.me/blog/free-tools-every-student-developer-should-use-2026)
@@ -180,33 +119,12 @@ I write about building real products, open source and what I learn along the way
 
 [Read more on blog.prodhosh.me](https://blog.prodhosh.me)
 
----
+<sub>The koi is redrawn every night from what I shipped that day, with <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>.</sub>
 
-## Work with me
+<br clear="both">
 
-| What | Details |
-| --- | --- |
-| Freelance | Web apps, software products and internal tools for businesses |
-| Full-time | SDE roles, especially around agentic AI, fintech and backend systems |
-| Reach me | [hello@prodhosh.me](mailto:hello@prodhosh.me) |
+## Badges
 
-Got a question, some feedback, or just want to say hi? Open a thread in [Discussions](https://github.com/PRODHOSH/PRODHOSH/discussions). I read every one.
+<a href="https://holopin.io/@prodhosh"><img src="https://holopin.me/prodhosh" alt="My Holopin badge board" width="100%"></a>
 
-<div align="center">
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="A pixel art developer coding at a desk in a cozy game room" width="100%">
-
-<h3>This is me at 2am, shipping something. Come say hi.</h3>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-prodhoshvs-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prodhoshvs)
-[![Instagram](https://img.shields.io/badge/Instagram-itzprodhosh-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/itzprodhosh)
-[![All links](https://img.shields.io/badge/All_links-links.prodhosh.me-7F00FF?style=for-the-badge&logo=linktree&logoColor=white)](https://links.prodhosh.me)
-[![Discussions](https://img.shields.io/badge/Say_hi-Discussions-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRODHOSH/PRODHOSH/discussions)
-
-<br>
-
-Thanks for stopping by.
-
-</div>
+<p align="center"><b>Thanks for stopping by. <a href="https://github.com/PRODHOSH/PRODHOSH/discussions">Come say hi.</a></b></p>
